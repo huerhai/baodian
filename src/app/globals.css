@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-chinese: 'Noto Sans SC', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-chinese);
+  background: linear-gradient(135deg, #f0f7ff 0%, #e0efff 100%);
+  min-height: 100vh;
+}
+
+@layer components {
+  .card-shadow {
+    box-shadow: 0 4px 20px rgba(30, 64, 175, 0.08), 0 1px 3px rgba(30, 64, 175, 0.05);
+  }
+
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-3 px-6 rounded-xl transition-all duration-200 shadow-lg shadow-primary-600/25 hover:shadow-primary-700/30 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-primary-600 border border-primary-200 font-medium py-3 px-6 rounded-xl transition-all duration-200 hover:border-primary-300 active:scale-95;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl p-6 card-shadow transition-all duration-300 hover:shadow-xl hover:shadow-primary-100/50;
+  }
+
+  .section-title {
+    @apply text-2xl font-bold text-gray-900 mb-1;
+  }
+
+  .section-subtitle {
+    @apply text-sm text-gray-500 mb-6;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-blue {
+    @apply badge bg-primary-100 text-primary-700;
+  }
+
+  .badge-green {
+    @apply badge bg-emerald-100 text-emerald-700;
+  }
+
+  .badge-amber {
+    @apply badge bg-amber-100 text-amber-700;
+  }
+
+  .input-field {
+    @apply w-full border border-gray-200 rounded-xl px-4 py-3 text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200;
+  }
+
+  .textarea-field {
+    @apply w-full border border-gray-200 rounded-xl px-4 py-3 text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200 resize-none font-mono text-sm leading-relaxed;
+  }
+
+  .tag-item {
+    @apply flex items-center gap-2 px-3 py-1.5 bg-gray-50 rounded-lg text-sm text-gray-600;
+  }
+
+  .comparison-header {
+    @apply bg-primary-600 text-white font-semibold py-3 px-4 text-center;
+  }
+
+  .comparison-cell {
+    @apply py-3 px-4 border-b border-gray-100 text-center text-sm;
+  }
+
+  .comparison-label {
+    @apply py-3 px-4 border-b border-gray-100 bg-gray-50 font-medium text-gray-700 text-left text-sm;
+  }
+}
